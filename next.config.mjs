@@ -4,6 +4,9 @@ const config = {
   eslint: { ignoreDuringBuilds: true },
   typescript: { ignoreBuildErrors: true },
   images: {
+    // Load pictures straight from their source instead of through Vercel's
+    // image service (/_next/image), which has a small free allowance.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
