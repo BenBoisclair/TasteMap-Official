@@ -25,7 +25,6 @@ export default function ImageFill({
           objectFit: contain ? "contain" : "cover",
         }}
         alt={alt}
-        priority={true}
       />
       {children}
     </div>

@@ -10,7 +10,7 @@ export default function LandingHeader() {
       <div className="flex gap-2 md:w-full ">
         <div className="flex flex-col">
           <ImageFill
-            src={`/images/3.png`}
+            src={`/images/3.jpg`}
             className=" rounded-br-3xl w-full h-full min-w-[215px]"
             alt="Picture">
             <Link href={`/market/${featuredMarketId}`}>
@@ -24,12 +24,12 @@ export default function LandingHeader() {
 
         <div className="flex flex-col gap-2  md:grow md:max-w-[200px]">
           <ImageFill
-            src={`/images/4.png`}
+            src={`/images/4.jpg`}
             alt="Picture"
             className="w-[167px] h-[51px] rounded-bl-3xl md:w-full"
           />
           <ImageFill
-            src={`/images/1.png`}
+            src={`/images/1.jpg`}
             alt="Picture"
             className="w-[167px] h-[200px] rounded-l-3xl md:w-full"
           />
@@ -54,12 +54,12 @@ export default function LandingHeader() {
       <Link href={`/market/${featuredMarketId}`}>
         <div className="flex gap-2">
           <ImageFill
-            src={`/images/2.png`}
+            src={`/images/2.jpg`}
             className="w-[145px] h-[90px] rounded-bl-3xl rounded-tr-3xl shrink-0"
             alt="Picture"
           />
           <ImageFill
-            src={`/images/5.png`}
+            src={`/images/5.jpg`}
             className="w-full h-[90px] rounded-tl-3xl rounded-br-3xl"
             alt="Picture"
           />
